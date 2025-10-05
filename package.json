@@ -1,0 +1,9 @@
+{
+  "name": "andorai-doc",
+  "version": "1.0.0",
+  "main": "api/create-docx.js",
+  "dependencies": {
+    "docx": "^8.1.2",
+    "axios": "^1.7.3"
+  }
+}
